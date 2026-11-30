@@ -50,3 +50,8 @@ See [`docs/README.md`](docs/README.md) for the current pre-release status and ro
 
 Use the [documentation index](docs/README.md) and [detailed operator guide](docs/USER_GUIDE.md) for setup, everyday use, feature behavior, and troubleshooting. Check the changelog and the current release before applying version-specific instructions.
 
+
+
+## Changelog and public history
+
+See the [changelog](CHANGELOG.md) for version/status notes and the [public commit index](CHANGELOG-COMMITS.md) for the exact history reviewed on November 30, 2026. Documentation updates do not by themselves publish or install a release.

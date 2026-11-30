@@ -15,3 +15,8 @@ The server owner guide will specify supported Torch/game versions, package insta
 ## Current best action
 
 Watch the [README](../README.md) and [roadmap](ROADMAP.md) for release status. Do not point a production server at the private build, treat the roadmap as an API contract, or enable undocumented NPC behavior. Ask TROA for supported-release information if you need a package today.
+
+
+## Public history review - November 30, 2026
+
+The [changelog](../CHANGELOG.md) and [public commit index](../CHANGELOG-COMMITS.md) reconcile the published documentation history. Their date does not imply a new package, feature activation or completed live-server acceptance. Keep using version-specific setup and availability notes above.

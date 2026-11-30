@@ -19,3 +19,8 @@ The next public milestone is a restart-safe server lifecycle followed by a singl
 
 The maintained setup and feature guide is docs/USER_GUIDE.md; keep its status statements aligned with the public release and roadmap.
 
+
+
+## 2026-11-30 - Public changelog reconciliation
+
+Reconciled changelog and README with the existing public history through `f7fa167e105e`; added the linked public commit index. Reconcile the public project introduction, staged lifecycle/first-patrol roadmap, operator-status guide and October Bifrost capability notice. Documentation only: no runtime/source publication, release artifact replacement, deployment, configuration or data change. Validation for this update checks Markdown references, exact commit coverage and documentation-only scope; historical runtime test results are not rerun or enlarged.
